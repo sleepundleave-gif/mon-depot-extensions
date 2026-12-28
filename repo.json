@@ -1,0 +1,8 @@
+{
+  "index_v2": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/index.pb",
+  "meta": {
+    "name": "Mon Dépôt Extensions",
+    "website": "https://github.com/sleepundleave-gif/mon-depot-extensions",
+    "signingKeyFingerprint": "REMPLACE_PAR_L_EMPREINTE_SHA256_DE_TA_CLE_DE_SIGNATURE"
+  }
+}

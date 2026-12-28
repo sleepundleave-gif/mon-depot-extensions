@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon Dépôt Extensions — Mihon / Tachiyomi</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background: #f5f5f5; color: #222; }
+  h1 { text-align: center; }
+  .ext { background: #fff; border-radius: 10px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 4px rgba(0,0,0,.1); display: flex; justify-content: space-between; align-items: center; }
+  .ext h3 { margin: 0 0 4px; }
+  .ext .meta { color: #666; font-size: 13px; }
+  .btn { background: #4caf50; color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; white-space: nowrap; }
+  .btn:hover { background: #43a047; }
+  .nsfw { background: #e53935; color: #fff; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>📚 Mon Dépôt Extensions</h1>
+<p style="text-align:center; color:#666;">Extensions pour Mihon / Tachiyomi — clique pour télécharger l'APK</p>
+<div id="list"></div>
+<script>
+  fetch('index.json')
+    .then(r => r.json())
+    .then(data => {
+      const list = document.getElementById('list');
+      data.forEach(ext => {
+        const div = document.createElement('div');
+        div.className = 'ext';
+        const sources = ext.sources.map(s => s.name).join(', ');
+        div.innerHTML = `
+          <div>
+            <h3>${ext.name} ${ext.nsfw ? '<span class="nsfw">NSFW</span>' : ''}</h3>
+            <div class="meta">Langue : ${ext.lang} · Version : ${ext.version}<br>Sources : ${sources}</div>
+          </div>
+          <a class="btn" href="apk/${ext.apk}">⬇ Installer</a>`;
+        list.appendChild(div);
+      });
+    });
+</script>
+</body>
+</html>

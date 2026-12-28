@@ -126,11 +126,16 @@ keytool -list -v -keystore ton-keystore.jks -alias ton-alias
 bash publier_github.sh
 ```
 
-3. Une fois publié, l'URL à coller dans Mihon est :
+3. Une fois publié, les URLs à coller dans Mihon / Suwayomi (**modernes**, recommandées) sont :
 
 ```
-https://raw.githubusercontent.com/<ton-pseudo>/<ton-dépôt>/main/repo.json
+https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/index-v2.json
+https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/index.pb
 ```
+
+> `repo.json` reste utile pour les anciens lecteurs (il contient aussi les champs modernes `name`, `badgeLabel`, `signingKey`, `contact`, `extensionList`), mais les applis modernes (exactement : Mihon 0.21, Suwayomi) lisent directement `index-v2.json` ou `index.pb`. Sans ces champs, elles répondent : *« Fields [badgeLabel, signingKey, contact] are required… »*.
+>
+> Après toute modification de `index.json` (catalogue legacy), régénère les index modernes avec : `python3 generer_index_pb.py`
 
 ---
 

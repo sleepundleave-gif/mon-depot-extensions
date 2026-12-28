@@ -1,27 +1,46 @@
 #!/usr/bin/env python3
 """
-Génère le fichier index.pb (Protobuf) à partir de index.json.
+Génère les index MODERNES (Mihon 0.20+/0.21, Suwayomi) à partir de index.json
+(format legacy tableau, qui reste le catalogue source).
 
-Le fichier index.pb est le format binaire que Mihon/Tachiyomi lit
-pour connaître les extensions disponibles dans ton dépôt.
-Il est compressé en gzip.
+Produit :
+- index-v2.json : Index moderne JSON {name, badgeLabel, signingKey, contact,
+  extensionList{extensions[]}} — l'URL à coller dans Mihon/Suwayomi modernes.
+- index.pb      : même Index en Protobuf (gzip), schéma vérifié sur l'index
+  public Keiyoushi (index.proto TachiyomiX) :
+    Index{1:name, 2:badgeLabel, 3:signingKey, 4:contact{1:website,2:discord},
+          5:iconUrl, 101:extensionList{1:repeated Extension}}
+    Extension{1:name, 2:packageName, 3:resources{1:apkUrl,2:iconUrl,501:jarUrl},
+              4:extensionLib, 5:versionCode, 6:versionName,
+              7:contentWarning(1=SAFE,2=MIXED,3=NSFW), 8:repeated Source}
+    Source{1:id, 2:name, 3:language, 4:homeUrl}
+- repo.json     : conserve index_v2 + meta legacy, et ajoute les champs
+  modernes au premier niveau (pour que même l'URL repo.json soit acceptée
+  par les lecteurs modernes).
 
-Utilisation :
-    python3 generer_index_pb.py
+signingKey : reprend meta.signingKeyFingerprint de repo.json UNIQUEMENT si
+c'est une vraie empreinte hexadécimale de 64 caractères ; sinon "" (vide =
+magasin non signé, aucun APK ne sera considéré de confiance tant que la
+vraie clé n'est pas publiée — normal tant qu'il n'y a aucun APK signé).
 
-Prérequis : aucun (encodage Protobuf manuel, sans dépendance).
+Utilisation : python3 generer_index_pb.py   (aucune dépendance)
 """
 
-import json
 import gzip
+import json
 import os
+import re
+
+BADGE_LABEL = "FR"
+STORE_NAME = "Mon Dépôt Extensions"
+WARNING_SAFE, WARNING_NSFW = 1, 3  # enum vérifié sur Keiyoushi (MIXED=2)
+
 
 # ---------- Encodage Protobuf (wire format) ----------
 
 def varint(n):
-    """Encode un entier en varint protobuf."""
     out = b""
-    n = n & 0xFFFFFFFFFFFFFFFF  # gère les entiers signés 64 bits
+    n &= 0xFFFFFFFFFFFFFFFF
     while True:
         b = n & 0x7F
         n >>= 7
@@ -32,73 +51,151 @@ def varint(n):
             break
     return out
 
+
 def tag(field, wire):
-    """Construit le tag d'un champ (field_number << 3 | wire_type)."""
     return varint((field << 3) | wire)
 
+
 def string_field(field, s):
-    """Champ de type string (wire_type 2)."""
     data = s.encode("utf-8")
     return tag(field, 2) + varint(len(data)) + data
 
+
 def int_field(field, n):
-    """Champ de type entier (wire_type 0 = varint)."""
-    return tag(field, 0) + varint(n)
+    return tag(field, 0) + varint(int(n))
+
 
 def message_field(field, msg_bytes):
-    """Champ de type message imbriqué (wire_type 2)."""
     return tag(field, 2) + varint(len(msg_bytes)) + msg_bytes
 
-# ---------- Schéma de l'index ----------
-# Extension : name=1, pkg=2, apk=3, lang=4, code=5, version=6, nsfw=7, sources=8
-# Source    : name=1, lang=2, baseUrl=3, id=4
-# Index     : extensions=1 (répété)
+
+# ---------- Construction de l'Index moderne ----------
+
+def signing_key(repo):
+    fp = str(repo.get("meta", {}).get("signingKeyFingerprint", "")).strip()
+    return fp.lower() if re.fullmatch(r"[0-9a-fA-F]{64}", fp) else ""
+
+
+def apk_url(website, apk):
+    parts = website.rstrip("/").split("/")
+    owner, repo_name = parts[-2], parts[-1]
+    return f"https://raw.githubusercontent.com/{owner}/{repo_name}/main/apk/{apk}"
+
+
+def modern_extension(ext, website):
+    name = ext.get("name", "")
+    if name.startswith("Tachiyomi: "):
+        name = name[len("Tachiyomi: "):]
+    version = str(ext.get("version", "1.4.1"))
+    lib_parts = version.split(".")[:2]
+    return {
+        "name": name,
+        "packageName": ext.get("pkg", ""),
+        "resources": {"apkUrl": apk_url(website, ext.get("apk", ""))},
+        "extensionLib": ".".join(lib_parts) if len(lib_parts) == 2 else "1.4",
+        "versionCode": str(ext.get("code", 0)),
+        "versionName": version,
+        "contentWarning": ("CONTENT_WARNING_NSFW" if ext.get("nsfw") == 1
+                            else "CONTENT_WARNING_SAFE"),
+        "sources": [
+            {
+                "id": str(src.get("id", 0)),
+                "name": src.get("name", ""),
+                "language": src.get("lang", ""),
+                "homeUrl": src.get("baseUrl", ""),
+            }
+            for src in ext.get("sources", [])
+        ],
+    }
+
+
+def build_modern_index(extensions, repo):
+    website = repo.get("meta", {}).get("website", "")
+    return {
+        "name": STORE_NAME,
+        "badgeLabel": BADGE_LABEL,
+        "signingKey": signing_key(repo),
+        "contact": {"website": website, "discord": None},
+        "extensionList": {
+            "extensions": [modern_extension(e, website) for e in extensions]
+        },
+        "extensionListUrl": None,
+    }
+
+
+# ---------- Encodage Protobuf de l'Index moderne ----------
 
 def encode_source(src):
     out = b""
-    out += string_field(1, src.get("name", ""))
-    out += string_field(2, src.get("lang", ""))
-    out += string_field(3, src.get("baseUrl", ""))
-    out += int_field(4, int(src.get("id", 0)))
+    out += int_field(1, int(src["id"]))
+    out += string_field(2, src["name"])
+    out += string_field(3, src["language"])
+    out += string_field(4, src["homeUrl"])
     return out
+
 
 def encode_extension(ext):
     out = b""
-    out += string_field(1, ext.get("name", ""))
-    out += string_field(2, ext.get("pkg", ""))
-    out += string_field(3, ext.get("apk", ""))
-    out += string_field(4, ext.get("lang", ""))
-    out += int_field(5, int(ext.get("code", 0)))
-    out += string_field(6, ext.get("version", ""))
-    out += int_field(7, int(ext.get("nsfw", 0)))
-    for src in ext.get("sources", []):
+    out += string_field(1, ext["name"])
+    out += string_field(2, ext["packageName"])
+    resources = string_field(1, ext["resources"]["apkUrl"])
+    out += message_field(3, resources)
+    out += string_field(4, ext["extensionLib"])
+    out += int_field(5, int(ext["versionCode"]))
+    out += string_field(6, ext["versionName"])
+    out += int_field(7, WARNING_NSFW if ext["contentWarning"] == "CONTENT_WARNING_NSFW"
+                     else WARNING_SAFE)
+    for src in ext["sources"]:
         out += message_field(8, encode_source(src))
     return out
 
-def encode_index(extensions):
+
+def encode_index(index):
     out = b""
-    for ext in extensions:
-        out += message_field(1, encode_extension(ext))
+    out += string_field(1, index["name"])
+    out += string_field(2, index["badgeLabel"])
+    if index["signingKey"]:
+        out += string_field(3, index["signingKey"])
+    contact = string_field(1, index["contact"]["website"])
+    if index["contact"].get("discord"):
+        contact += string_field(2, index["contact"]["discord"])
+    out += message_field(4, contact)
+    ext_list = b"".join(message_field(1, encode_extension(e))
+                        for e in index["extensionList"]["extensions"])
+    out += message_field(101, ext_list)
     return out
+
 
 # ---------- Génération ----------
 
 def main():
     dossier = os.path.dirname(os.path.abspath(__file__))
-    chemin_json = os.path.join(dossier, "index.json")
-    chemin_pb = os.path.join(dossier, "index.pb")
-
-    with open(chemin_json, "r", encoding="utf-8") as f:
+    with open(os.path.join(dossier, "index.json"), encoding="utf-8") as f:
         extensions = json.load(f)
+    with open(os.path.join(dossier, "repo.json"), encoding="utf-8") as f:
+        repo = json.load(f)
 
-    binaire = encode_index(extensions)
+    index = build_modern_index(extensions, repo)
 
-    # Compression gzip (format attendu par Mihon)
+    # index-v2.json (moderne, lisible)
+    chemin_json = os.path.join(dossier, "index-v2.json")
+    with open(chemin_json, "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=2)
+
+    # index.pb (moderne, protobuf gzip)
+    chemin_pb = os.path.join(dossier, "index.pb")
     with gzip.open(chemin_pb, "wb") as f:
-        f.write(binaire)
+        f.write(encode_index(index))
 
-    taille = os.path.getsize(chemin_pb)
-    print(f"✅ index.pb généré : {len(extensions)} extension(s), {taille} octets")
+    # repo.json : champs modernes au premier niveau EN PLUS du legacy
+    repo.update(index)
+    with open(os.path.join(dossier, "repo.json"), "w", encoding="utf-8") as f:
+        json.dump(repo, f, ensure_ascii=False, indent=2)
+
+    print(f"✅ index-v2.json + index.pb générés : {len(extensions)} extension(s)"
+          f" | index.pb = {os.path.getsize(chemin_pb)} octets"
+          f" | signingKey = {'définie' if index['signingKey'] else 'vide (placeholder en attendant un vrai APK signé)'}")
+
 
 if __name__ == "__main__":
     main()

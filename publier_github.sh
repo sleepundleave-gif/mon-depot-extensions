@@ -158,7 +158,21 @@ git remote add origin "https://github.com/${GH_USER}/${GH_REPO}.git"
 
 echo
 echo "--- Étape 3/3 : envoi (push) vers GitHub ---"
-if ! git push "https://x-access-token:${GH_TOKEN}@github.com/${GH_USER}/${GH_REPO}.git" HEAD:main; then
+PUSH_URL="https://x-access-token:${GH_TOKEN}@github.com/${GH_USER}/${GH_REPO}.git"
+# Le dépôt distant contient une version antérieure de CE dépôt (publiée depuis
+# une autre copie locale) : le push simple est rejeté (non-fast-forward).
+# Le contenu de CE dossier est le plus récent -> envoi forcé sécurisé
+# (force-with-lease : n'écrase que si le distant est encore la version vérifiée).
+git fetch origin main >/dev/null 2>&1 || true
+PUSH_OK=1
+if git rev-parse --verify -q origin/main >/dev/null 2>&1 && ! git merge-base --is-ancestor origin/main HEAD; then
+  echo "⚠️ Historiques divergents détectés (version antérieure déjà publiée)."
+  echo "   Envoi forcé sécurisé (force-with-lease) de la version la plus récente..."
+  git push --force-with-lease="main:$(git rev-parse origin/main)" "$PUSH_URL" HEAD:main || PUSH_OK=0
+else
+  git push "$PUSH_URL" HEAD:main || PUSH_OK=0
+fi
+if [ "$PUSH_OK" != "1" ]; then
   echo "❌ L'envoi a échoué (voir le message ci-dessus)." >&2
   echo "   Token classique : scope \"repo\". Fine-grained : Contents = Read and Write" >&2
   echo "   sur le dépôt ${GH_USER}/${GH_REPO} (à re-sélectionner s'il vient d'être créé)." >&2

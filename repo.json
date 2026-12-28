@@ -3,11 +3,11 @@
   "meta": {
     "name": "Mon Dépôt Extensions",
     "website": "https://github.com/sleepundleave-gif/mon-depot-extensions",
-    "signingKeyFingerprint": "REMPLACE_PAR_L_EMPREINTE_SHA256_DE_TA_CLE_DE_SIGNATURE"
+    "signingKeyFingerprint": "decd5bb102aa4e64d4b0f2ee75c959d01682a5bcbbadeacaa5c56a6ce792068e"
   },
   "name": "Mon Dépôt Extensions",
   "badgeLabel": "FR",
-  "signingKey": "",
+  "signingKey": "decd5bb102aa4e64d4b0f2ee75c959d01682a5bcbbadeacaa5c56a6ce792068e",
   "contact": {
     "website": "https://github.com/sleepundleave-gif/mon-depot-extensions",
     "discord": null

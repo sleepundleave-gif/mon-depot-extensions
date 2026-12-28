@@ -33,7 +33,7 @@ import re
 
 BADGE_LABEL = "FR"
 STORE_NAME = "Mon Dépôt Extensions"
-WARNING_SAFE, WARNING_NSFW = 1, 3  # enum vérifié sur Keiyoushi (MIXED=2)
+WARNINGS = {"CONTENT_WARNING_SAFE": 1, "CONTENT_WARNING_MIXED": 2, "CONTENT_WARNING_NSFW": 3}
 
 
 # ---------- Encodage Protobuf (wire format) ----------
@@ -94,14 +94,18 @@ def modern_extension(ext, website, icon):
         name = name[len("Tachiyomi: "):]
     version = str(ext.get("version", "1.4.1"))
     lib_parts = version.split(".")[:2]
+    resources = {"apkUrl": apk_url(website, ext.get("apk", "")),
+                 "iconUrl": ext.get("icon") or icon}
+    if ext.get("jar"):
+        resources["jarUrl"] = apk_url(website, ext["jar"])
     return {
         "name": name,
         "packageName": ext.get("pkg", ""),
-        "resources": {"apkUrl": apk_url(website, ext.get("apk", "")), "iconUrl": icon},
+        "resources": resources,
         "extensionLib": ".".join(lib_parts) if len(lib_parts) == 2 else "1.4",
         "versionCode": str(ext.get("code", 0)),
         "versionName": version,
-        "contentWarning": ("CONTENT_WARNING_NSFW" if ext.get("nsfw") == 1
+        "contentWarning": ext.get("contentWarning") or ("CONTENT_WARNING_NSFW" if ext.get("nsfw") == 1
                             else "CONTENT_WARNING_SAFE"),
         "sources": [
             {
@@ -148,12 +152,13 @@ def encode_extension(ext):
     out += string_field(2, ext["packageName"])
     resources = string_field(1, ext["resources"]["apkUrl"])
     resources += string_field(2, ext["resources"]["iconUrl"])
+    if ext["resources"].get("jarUrl"):
+        resources += string_field(501, ext["resources"]["jarUrl"])
     out += message_field(3, resources)
     out += string_field(4, ext["extensionLib"])
     out += int_field(5, int(ext["versionCode"]))
     out += string_field(6, ext["versionName"])
-    out += int_field(7, WARNING_NSFW if ext["contentWarning"] == "CONTENT_WARNING_NSFW"
-                     else WARNING_SAFE)
+    out += int_field(7, WARNINGS[ext["contentWarning"]])
     for src in ext["sources"]:
         out += message_field(8, encode_source(src))
     return out

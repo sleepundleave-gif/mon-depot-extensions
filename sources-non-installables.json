@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Tachiyomi: MultiManga",
+    "pkg": "eu.kanade.tachiyomi.extension.all.multimanga",
+    "baseUrl": "https://example-manga1.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Bato",
+    "pkg": "eu.kanade.tachiyomi.extension.all.bato",
+    "baseUrl": "https://bato.to",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Sushiscan.fr",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.sushiscanfr",
+    "baseUrl": "https://sushiscan.fr",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Raijin Scans",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.raijinscans",
+    "baseUrl": "https://raijinscans.fr",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Harmony-Scan",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.bananascan",
+    "baseUrl": "https://harmonyscan.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Siren Scans FR",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.sirenscansfr",
+    "baseUrl": "https://sirenscansfr.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Lelscan",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.lelscan",
+    "baseUrl": "https://lelscan.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: MangaSail",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.mangasail",
+    "baseUrl": "https://mangasail.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Manga Plus",
+    "pkg": "eu.kanade.tachiyomi.extension.all.mangaplus",
+    "raison": "doublon de package (déjà présent)"
+  },
+  {
+    "name": "Tachiyomi: Mangas.io",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.mangas",
+    "baseUrl": "https://mangas.io",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Izneo",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.izneo",
+    "baseUrl": "https://izneo.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Pornhwa",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.pornhwa",
+    "baseUrl": "https://pornhwa.fr",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Scan-Hentai",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.scanhentai",
+    "baseUrl": "https://scan-hentai.net",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Hentai Scantrad VF",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.hentaiscantradvf",
+    "baseUrl": "https://hentai.scantrad-vf.cc",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: HHentai",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.hhentai",
+    "baseUrl": "https://hhentai.fr",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: X-Manga.net",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.xmanganet",
+    "baseUrl": "https://x-manga.net",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Hentai Paradise",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.hentaiparadise",
+    "baseUrl": "https://hentai-paradise.fr",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: YaoiScan FR",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.yaoiscanfr",
+    "baseUrl": "https://yaoiscan.fr",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Lezhin FR",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.lezhinfr",
+    "baseUrl": "https://www.lezhinfr.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Toomics FR",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.toomicsfr",
+    "baseUrl": "https://www.toomics.com",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: NHentai",
+    "pkg": "eu.kanade.tachiyomi.extension.all.nhentai",
+    "baseUrl": "https://nhentai.net",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Hitomi.la",
+    "pkg": "eu.kanade.tachiyomi.extension.all.hitomi",
+    "baseUrl": "https://hitomi.la",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: E-Hentai",
+    "pkg": "eu.kanade.tachiyomi.extension.all.ehentai",
+    "baseUrl": "https://e-hentai.org",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: Pururin",
+    "pkg": "eu.kanade.tachiyomi.extension.all.pururin",
+    "baseUrl": "https://pururin.to",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: MangaKai",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.mangakai",
+    "baseUrl": "https://mangakai.eu",
+    "raison": "aucun APK/JAR officiel disponible (non installé -> évite le 404)"
+  },
+  {
+    "name": "Tachiyomi: MangaTaro",
+    "pkg": "eu.kanade.tachiyomi.extension.all.mangataro",
+    "raison": "package all sans source FR dans l'index Keiyoushi (retiré pour garder le dépôt 100% FR)"
+  }
+]

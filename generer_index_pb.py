@@ -76,13 +76,19 @@ def signing_key(repo):
     return fp.lower() if re.fullmatch(r"[0-9a-fA-F]{64}", fp) else ""
 
 
+def icon_url(website):
+    parts = website.rstrip("/").split("/")
+    owner, repo_name = parts[-2], parts[-1]
+    return f"https://raw.githubusercontent.com/{owner}/{repo_name}/main/icon.png"
+
+
 def apk_url(website, apk):
     parts = website.rstrip("/").split("/")
     owner, repo_name = parts[-2], parts[-1]
     return f"https://raw.githubusercontent.com/{owner}/{repo_name}/main/apk/{apk}"
 
 
-def modern_extension(ext, website):
+def modern_extension(ext, website, icon):
     name = ext.get("name", "")
     if name.startswith("Tachiyomi: "):
         name = name[len("Tachiyomi: "):]
@@ -91,7 +97,7 @@ def modern_extension(ext, website):
     return {
         "name": name,
         "packageName": ext.get("pkg", ""),
-        "resources": {"apkUrl": apk_url(website, ext.get("apk", ""))},
+        "resources": {"apkUrl": apk_url(website, ext.get("apk", "")), "iconUrl": icon},
         "extensionLib": ".".join(lib_parts) if len(lib_parts) == 2 else "1.4",
         "versionCode": str(ext.get("code", 0)),
         "versionName": version,
@@ -111,13 +117,15 @@ def modern_extension(ext, website):
 
 def build_modern_index(extensions, repo):
     website = repo.get("meta", {}).get("website", "")
+    icon = icon_url(website)
     return {
         "name": STORE_NAME,
         "badgeLabel": BADGE_LABEL,
         "signingKey": signing_key(repo),
         "contact": {"website": website, "discord": None},
+        "iconUrl": icon,
         "extensionList": {
-            "extensions": [modern_extension(e, website) for e in extensions]
+            "extensions": [modern_extension(e, website, icon) for e in extensions]
         },
         "extensionListUrl": None,
     }
@@ -139,6 +147,7 @@ def encode_extension(ext):
     out += string_field(1, ext["name"])
     out += string_field(2, ext["packageName"])
     resources = string_field(1, ext["resources"]["apkUrl"])
+    resources += string_field(2, ext["resources"]["iconUrl"])
     out += message_field(3, resources)
     out += string_field(4, ext["extensionLib"])
     out += int_field(5, int(ext["versionCode"]))
@@ -160,6 +169,8 @@ def encode_index(index):
     if index["contact"].get("discord"):
         contact += string_field(2, index["contact"]["discord"])
     out += message_field(4, contact)
+    if index.get("iconUrl"):
+        out += string_field(5, index["iconUrl"])
     ext_list = b"".join(message_field(1, encode_extension(e))
                         for e in index["extensionList"]["extensions"])
     out += message_field(101, ext_list)

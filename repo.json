@@ -18,7 +18,8 @@
         "name": "MultiManga",
         "packageName": "eu.kanade.tachiyomi.extension.all.multimanga",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.multimanga-v1.4.1.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.multimanga-v1.4.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "1",
@@ -49,7 +50,8 @@
         "name": "MangaDex",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangadex-v1.4.58.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangadex-v1.4.58.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "58",
@@ -68,7 +70,8 @@
         "name": "MangaPlus",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangaplus-v1.4.120.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangaplus-v1.4.120.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "120",
@@ -87,7 +90,8 @@
         "name": "Bato",
         "packageName": "eu.kanade.tachiyomi.extension.all.bato",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.bato-v1.4.259.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.bato-v1.4.259.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "259",
@@ -106,7 +110,8 @@
         "name": "Scan VF",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scanvf",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanvf-v1.4.166.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanvf-v1.4.166.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "166",
@@ -125,7 +130,8 @@
         "name": "Japscan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.japscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.japscan-v1.4.78.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.japscan-v1.4.78.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "78",
@@ -144,7 +150,8 @@
         "name": "Manga-Scantrad",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangascantrad",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangascantrad-v1.4.203.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangascantrad-v1.4.203.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "203",
@@ -163,7 +170,8 @@
         "name": "Mangakawaii",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangakawaii",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangakawaii-v1.4.25.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangakawaii-v1.4.25.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "25",
@@ -182,7 +190,8 @@
         "name": "Sushiscan.fr",
         "packageName": "eu.kanade.tachiyomi.extension.fr.sushiscanfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.sushiscanfr-v1.4.38.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.sushiscanfr-v1.4.38.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "38",
@@ -201,7 +210,8 @@
         "name": "Mangas-Origines.fr",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangasoriginesfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangasoriginesfr-v1.4.275.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangasoriginesfr-v1.4.275.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "275",
@@ -220,7 +230,8 @@
         "name": "Banchan Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.banchanscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.banchanscan-v1.4.49.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.banchanscan-v1.4.49.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "49",
@@ -239,7 +250,8 @@
         "name": "LanorTrad",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lanortrad",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lanortrad-v1.4.188.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lanortrad-v1.4.188.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "188",
@@ -258,7 +270,8 @@
         "name": "Raijin Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.raijinscans",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.raijinscans-v1.4.299.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.raijinscans-v1.4.299.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "299",
@@ -277,7 +290,8 @@
         "name": "Poseidon Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.poseidonscans",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.poseidonscans-v1.4.30.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.poseidonscans-v1.4.30.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "30",
@@ -296,7 +310,8 @@
         "name": "Ma Brute",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mabrute",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mabrute-v1.4.260.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mabrute-v1.4.260.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "260",
@@ -315,7 +330,8 @@
         "name": "Manga-Corporation",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangacorporation",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangacorporation-v1.4.110.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangacorporation-v1.4.110.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "110",
@@ -334,7 +350,8 @@
         "name": "MangaHub.fr",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangahubfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangahubfr-v1.4.20.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangahubfr-v1.4.20.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "20",
@@ -353,7 +370,8 @@
         "name": "Pantheon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.pantheonscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.pantheonscan-v1.4.45.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.pantheonscan-v1.4.45.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "45",
@@ -372,7 +390,8 @@
         "name": "Lelscan-VF",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lelscanvf",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lelscanvf-v1.4.223.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lelscanvf-v1.4.223.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "223",
@@ -391,7 +410,8 @@
         "name": "Sushi-Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.sushiscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.sushiscan-v1.4.215.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.sushiscan-v1.4.215.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "215",
@@ -410,7 +430,8 @@
         "name": "Scan Reader",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scanreader",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanreader-v1.4.36.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanreader-v1.4.36.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "36",
@@ -429,7 +450,8 @@
         "name": "X-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scanhentaimenu",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanhentaimenu-v1.4.124.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanhentaimenu-v1.4.124.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "124",
@@ -448,7 +470,8 @@
         "name": "Astral-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.fr.astralmanga",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.astralmanga-v1.4.47.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.astralmanga-v1.4.47.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "47",
@@ -467,7 +490,8 @@
         "name": "Blossom Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.blossomscans",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.blossomscans-v1.4.283.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.blossomscans-v1.4.283.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "283",
@@ -486,7 +510,8 @@
         "name": "Dassou Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.dassouscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.dassouscan-v1.4.218.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.dassouscan-v1.4.218.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "218",
@@ -505,7 +530,8 @@
         "name": "Harmony-Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.bananascan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.bananascan-v1.4.31.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.bananascan-v1.4.31.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "31",
@@ -524,7 +550,8 @@
         "name": "Rimu Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.rimuscans",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.rimuscans-v1.4.290.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.rimuscans-v1.4.290.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "290",
@@ -543,7 +570,8 @@
         "name": "Siren Scans FR",
         "packageName": "eu.kanade.tachiyomi.extension.fr.sirenscansfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.sirenscansfr-v1.4.64.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.sirenscansfr-v1.4.64.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "64",
@@ -562,7 +590,8 @@
         "name": "Soft Epsilon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.softepsilonscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.softepsilonscan-v1.4.115.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.softepsilonscan-v1.4.115.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "115",
@@ -581,7 +610,8 @@
         "name": "Twatt",
         "packageName": "eu.kanade.tachiyomi.extension.fr.twatt",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.twatt-v1.4.299.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.twatt-v1.4.299.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "299",
@@ -600,7 +630,8 @@
         "name": "Aniverse",
         "packageName": "eu.kanade.tachiyomi.extension.fr.aniverse",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.aniverse-v1.4.32.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.aniverse-v1.4.32.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "32",
@@ -619,7 +650,8 @@
         "name": "Lelscan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lelscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lelscan-v1.4.296.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lelscan-v1.4.296.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "296",
@@ -638,7 +670,8 @@
         "name": "Scan-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scanmanga",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanmanga-v1.4.300.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanmanga-v1.4.300.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "300",
@@ -657,7 +690,8 @@
         "name": "Hana Book",
         "packageName": "eu.kanade.tachiyomi.extension.fr.hanabook",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hanabook-v1.4.204.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hanabook-v1.4.204.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "204",
@@ -676,7 +710,8 @@
         "name": "FuryoSquad",
         "packageName": "eu.kanade.tachiyomi.extension.fr.furyosquad",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.furyosquad-v1.4.26.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.furyosquad-v1.4.26.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "26",
@@ -695,7 +730,8 @@
         "name": "Scantrad Union",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scantradunion",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scantradunion-v1.4.114.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scantradunion-v1.4.114.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "114",
@@ -714,7 +750,8 @@
         "name": "MangaTaro",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangataro",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangataro-v1.4.24.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangataro-v1.4.24.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "24",
@@ -733,7 +770,8 @@
         "name": "CrunchyScan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.crunchyscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.crunchyscan-v1.4.286.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.crunchyscan-v1.4.286.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "286",
@@ -752,7 +790,8 @@
         "name": "MangaSail",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangasail",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangasail-v1.4.69.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangasail-v1.4.69.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "69",
@@ -771,7 +810,8 @@
         "name": "Epsilon Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.epsilonscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.epsilonscan-v1.4.149.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.epsilonscan-v1.4.149.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "149",
@@ -790,7 +830,8 @@
         "name": "Anime Sama",
         "packageName": "eu.kanade.tachiyomi.extension.fr.animesama",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.animesama-v1.4.215.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.animesama-v1.4.215.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "215",
@@ -809,7 +850,8 @@
         "name": "Manga Plus",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangaplus-v1.4.74.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.mangaplus-v1.4.74.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "74",
@@ -828,7 +870,8 @@
         "name": "Mangas.io",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangas",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangas-v1.4.277.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangas-v1.4.277.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "277",
@@ -847,7 +890,8 @@
         "name": "Izneo",
         "packageName": "eu.kanade.tachiyomi.extension.fr.izneo",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.izneo-v1.4.61.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.izneo-v1.4.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "61",
@@ -866,7 +910,8 @@
         "name": "Pornhwa",
         "packageName": "eu.kanade.tachiyomi.extension.fr.pornhwa",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.pornhwa-v1.4.301.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.pornhwa-v1.4.301.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "301",
@@ -885,7 +930,8 @@
         "name": "Scan-Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.fr.scanhentai",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanhentai-v1.4.302.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.scanhentai-v1.4.302.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "302",
@@ -904,7 +950,8 @@
         "name": "Hentai Scantrad VF",
         "packageName": "eu.kanade.tachiyomi.extension.fr.hentaiscantradvf",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hentaiscantradvf-v1.4.303.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hentaiscantradvf-v1.4.303.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "303",
@@ -923,7 +970,8 @@
         "name": "HHentai",
         "packageName": "eu.kanade.tachiyomi.extension.fr.hhentai",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hhentai-v1.4.304.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hhentai-v1.4.304.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "304",
@@ -942,7 +990,8 @@
         "name": "X-Manga.net",
         "packageName": "eu.kanade.tachiyomi.extension.fr.xmanganet",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.xmanganet-v1.4.305.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.xmanganet-v1.4.305.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "305",
@@ -961,7 +1010,8 @@
         "name": "Hentai Paradise",
         "packageName": "eu.kanade.tachiyomi.extension.fr.hentaiparadise",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hentaiparadise-v1.4.306.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hentaiparadise-v1.4.306.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "306",
@@ -980,7 +1030,8 @@
         "name": "YaoiScan FR",
         "packageName": "eu.kanade.tachiyomi.extension.fr.yaoiscanfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.yaoiscanfr-v1.4.307.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.yaoiscanfr-v1.4.307.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "307",
@@ -999,7 +1050,8 @@
         "name": "Lezhin FR",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lezhinfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lezhinfr-v1.4.308.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.lezhinfr-v1.4.308.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "308",
@@ -1018,7 +1070,8 @@
         "name": "Toomics FR",
         "packageName": "eu.kanade.tachiyomi.extension.fr.toomicsfr",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.toomicsfr-v1.4.309.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.toomicsfr-v1.4.309.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "309",
@@ -1037,7 +1090,8 @@
         "name": "NHentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentai",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.nhentai-v1.4.310.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.nhentai-v1.4.310.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "310",
@@ -1056,7 +1110,8 @@
         "name": "Hitomi.la",
         "packageName": "eu.kanade.tachiyomi.extension.all.hitomi",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.hitomi-v1.4.311.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.hitomi-v1.4.311.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "311",
@@ -1075,7 +1130,8 @@
         "name": "E-Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.ehentai",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.ehentai-v1.4.312.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.ehentai-v1.4.312.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "312",
@@ -1094,7 +1150,8 @@
         "name": "Pururin",
         "packageName": "eu.kanade.tachiyomi.extension.all.pururin",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.pururin-v1.4.313.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-all.pururin-v1.4.313.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "313",
@@ -1113,7 +1170,8 @@
         "name": "MangaKai",
         "packageName": "eu.kanade.tachiyomi.extension.fr.mangakai",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangakai-v1.4.314.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.mangakai-v1.4.314.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "314",
@@ -1132,7 +1190,8 @@
         "name": "Hentai Origines",
         "packageName": "eu.kanade.tachiyomi.extension.fr.hentaiorigines",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hentaiorigines-v1.4.315.apk"
+          "apkUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/apk/tachiyomi-fr.hentaiorigines-v1.4.315.apk",
+          "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
         },
         "extensionLib": "1.4",
         "versionCode": "315",
@@ -1149,5 +1208,6 @@
       }
     ]
   },
-  "extensionListUrl": null
+  "extensionListUrl": null,
+  "iconUrl": "https://raw.githubusercontent.com/sleepundleave-gif/mon-depot-extensions/main/icon.png"
 }
